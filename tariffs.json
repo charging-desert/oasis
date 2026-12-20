@@ -71,13 +71,13 @@
       "plan": "Standard",
       "monthly_fee_eur": 0,
       "prices": [
-        { "network": "own", "eur_per_kwh": null }
+        { "network": "own", "eur_per_kwh": 0.49 }
       ],
-      "blocking_fee": null,
+      "blocking_fee": { "after_minutes": null, "eur_per_minute": null, "max_eur": null, "condition": "Blockiergebühr vorhanden, Höhe noch nicht erfasst" },
       "own_network_operator_ids": [],
       "valid_from": null,
-      "checked": null,
-      "source": null,
+      "checked": "2026-12-20",
+      "source": "Nutzerangabe (TEAG-App)",
       "verified": false
     }
   ]
