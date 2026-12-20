@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "country": "DE",
+  "tariffs": [
+    {
+      "id": "enbw-mobility-plus-s",
+      "provider": "EnBW mobility+",
+      "plan": "S",
+      "monthly_fee_eur": 0,
+      "prices": [
+        { "network": "own", "eur_per_kwh": 0.54 },
+        { "network": "roaming", "eur_per_kwh_min": 0.54, "eur_per_kwh_max": 0.89 }
+      ],
+      "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 12, "condition": null },
+      "own_network_operator_ids": [],
+      "valid_from": "2026-12-15",
+      "checked": "2026-12-20",
+      "source": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife",
+      "verified": false
+    },
+    {
+      "id": "ionity-direct",
+      "provider": "IONITY",
+      "plan": "Direct (App, ohne Abo)",
+      "monthly_fee_eur": 0,
+      "prices": [
+        { "network": "own", "eur_per_kwh_min": 0.66, "eur_per_kwh_max": 0.76 }
+      ],
+      "blocking_fee": { "after_minutes": 60, "eur_per_minute": 0.10, "max_eur": 50, "condition": "nur bei Ladestart 6–22 Uhr" },
+      "own_network_operator_ids": [],
+      "valid_from": "2026-07-01",
+      "checked": "2026-12-20",
+      "source": "https://www.electrive.net/2026/06/23/ionity-erhoeht-ladepreise-im-schnitt-um-vier-prozent/",
+      "verified": false
+    },
+    {
+      "id": "electra-app",
+      "provider": "Electra",
+      "plan": "App ohne Abo",
+      "monthly_fee_eur": 0,
+      "prices": [
+        { "network": "own", "eur_per_kwh": 0.54 },
+        { "network": "roaming", "eur_per_kwh": null }
+      ],
+      "blocking_fee": { "after_minutes": 5, "eur_per_minute": 0.40, "max_eur": 50, "condition": "ab 80 % Ladestand an ausgelasteten DC-Säulen, Karenz 5 min" },
+      "own_network_operator_ids": [],
+      "valid_from": "2026-05-18",
+      "checked": "2026-12-20",
+      "source": "https://www.go-electra.com/de/price/",
+      "verified": false
+    },
+    {
+      "id": "ewe-go",
+      "provider": "EWE Go",
+      "plan": "Standard",
+      "monthly_fee_eur": 0,
+      "prices": [
+        { "network": "own", "eur_per_kwh": 0.52 },
+        { "network": "roaming", "eur_per_kwh": 0.62 }
+      ],
+      "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 24, "condition": "nur an Partnersäulen" },
+      "own_network_operator_ids": [],
+      "valid_from": null,
+      "checked": "2026-12-20",
+      "source": "https://www.ewe-go.de/ladetarif",
+      "verified": false
+    },
+    {
+      "id": "teag",
+      "provider": "TEAG",
+      "plan": "Standard",
+      "monthly_fee_eur": 0,
+      "prices": [
+        { "network": "own", "eur_per_kwh": null }
+      ],
+      "blocking_fee": null,
+      "own_network_operator_ids": [],
+      "valid_from": null,
+      "checked": null,
+      "source": null,
+      "verified": false
+    }
+  ]
+}

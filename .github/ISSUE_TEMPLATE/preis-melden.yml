@@ -1,0 +1,26 @@
+name: Preis melden
+description: Ein Tarif hat sich geändert oder fehlt.
+title: "Preis: <Anbieter> <Tarif>"
+labels: ["preis"]
+body:
+  - type: input
+    id: provider
+    attributes: { label: Anbieter, placeholder: "z. B. EnBW mobility+" }
+    validations: { required: true }
+  - type: input
+    id: plan
+    attributes: { label: Tarif, placeholder: "z. B. S" }
+    validations: { required: true }
+  - type: textarea
+    id: prices
+    attributes:
+      label: Preise
+      description: Grundgebühr, €/kWh (eigenes Netz / Fremdnetz, AC/DC), Blockiergebühr
+    validations: { required: true }
+  - type: input
+    id: valid_from
+    attributes: { label: Gültig ab, placeholder: "JJJJ-MM-TT" }
+  - type: input
+    id: source
+    attributes: { label: Quelle (Link), description: Bitte direkt die Seite des Anbieters }
+    validations: { required: true }
