@@ -12,7 +12,7 @@
         { "network": "roaming", "eur_per_kwh_min": 0.54, "eur_per_kwh_max": 0.89 }
       ],
       "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 12, "condition": null },
-      "own_network_operator_ids": [],
+      "own_network_operator_ids": ["DE*EBW"],
       "valid_from": "2026-12-15",
       "checked": "2026-12-20",
       "source": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife",
@@ -27,7 +27,7 @@
         { "network": "own", "eur_per_kwh_min": 0.66, "eur_per_kwh_max": 0.76 }
       ],
       "blocking_fee": { "after_minutes": 60, "eur_per_minute": 0.10, "max_eur": 50, "condition": "nur bei Ladestart 6–22 Uhr" },
-      "own_network_operator_ids": [],
+      "own_network_operator_ids": ["DE*IOY"],
       "valid_from": "2026-07-01",
       "checked": "2026-12-20",
       "source": "https://www.electrive.net/2026/06/23/ionity-erhoeht-ladepreise-im-schnitt-um-vier-prozent/",
@@ -43,7 +43,7 @@
         { "network": "roaming", "eur_per_kwh": null }
       ],
       "blocking_fee": { "after_minutes": 5, "eur_per_minute": 0.40, "max_eur": 50, "condition": "ab 80 % Ladestand an ausgelasteten DC-Säulen, Karenz 5 min" },
-      "own_network_operator_ids": [],
+      "own_network_operator_ids": ["DE*ELD"],
       "valid_from": "2026-05-18",
       "checked": "2026-12-20",
       "source": "https://www.go-electra.com/de/price/",
@@ -59,7 +59,7 @@
         { "network": "roaming", "eur_per_kwh": 0.62 }
       ],
       "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 24, "condition": "nur an Partnersäulen" },
-      "own_network_operator_ids": [],
+      "own_network_operator_ids": ["DE*EWE"],
       "valid_from": null,
       "checked": "2026-12-20",
       "source": "https://www.ewe-go.de/ladetarif",
@@ -74,7 +74,7 @@
         { "network": "own", "eur_per_kwh": 0.49 }
       ],
       "blocking_fee": { "after_minutes": null, "eur_per_minute": null, "max_eur": null, "condition": "Blockiergebühr vorhanden, Höhe noch nicht erfasst" },
-      "own_network_operator_ids": [],
+      "own_network_operator_ids": ["DE*MOE"],
       "valid_from": null,
       "checked": "2026-12-20",
       "source": "Nutzerangabe (TEAG-App)",
