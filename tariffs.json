@@ -14,9 +14,41 @@
       "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 12, "condition": null },
       "own_network_operator_ids": ["DE*EBW"],
       "valid_from": "2026-12-15",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "source": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife",
-      "verified": false
+      "verified": true
+    },
+    {
+      "id": "enbw-mobility-plus-m",
+      "provider": "EnBW mobility+",
+      "plan": "M",
+      "monthly_fee_eur": 5.99,
+      "prices": [
+        { "network": "own", "eur_per_kwh": 0.44 },
+        { "network": "roaming", "eur_per_kwh_min": 0.54, "eur_per_kwh_max": 0.89 }
+      ],
+      "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 12, "condition": null },
+      "own_network_operator_ids": ["DE*EBW"],
+      "valid_from": "2026-12-15",
+      "checked": "2026-12-22",
+      "source": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife",
+      "verified": true
+    },
+    {
+      "id": "enbw-mobility-plus-l",
+      "provider": "EnBW mobility+",
+      "plan": "L",
+      "monthly_fee_eur": 11.99,
+      "prices": [
+        { "network": "own", "eur_per_kwh": 0.37 },
+        { "network": "roaming", "eur_per_kwh_min": 0.54, "eur_per_kwh_max": 0.89 }
+      ],
+      "blocking_fee": { "after_minutes": 240, "eur_per_minute": 0.10, "max_eur": 12, "condition": null },
+      "own_network_operator_ids": ["DE*EBW"],
+      "valid_from": "2026-12-15",
+      "checked": "2026-12-22",
+      "source": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife",
+      "verified": true
     },
     {
       "id": "ionity-direct",
