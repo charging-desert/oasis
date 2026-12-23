@@ -106,7 +106,7 @@
         { "network": "own", "eur_per_kwh": 0.49 }
       ],
       "blocking_fee": { "after_minutes": null, "eur_per_minute": null, "max_eur": null, "condition": "Blockiergebühr vorhanden, Höhe noch nicht erfasst" },
-      "own_network_operator_ids": ["DE*MOE"],
+      "own_network_operator_ids": ["DE*TEA", "DE*TMO"],
       "valid_from": null,
       "checked": "2026-12-20",
       "source": "Nutzerangabe (TEAG-App)",
