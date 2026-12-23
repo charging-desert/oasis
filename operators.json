@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "country": "DE",
+  "operators": [
+    { "id": "aldi-nord", "brand": "ALDI Nord", "operator_ids": ["DE*ALN"], "names": ["ALDI Nord Deutschland Stiftung & Co. KG"] },
+    { "id": "aldi-sued", "brand": "ALDI SÜD", "operator_ids": ["DE*ALD"], "names": ["ALDI SÜD Immobilienverwaltungs-SE & Co. oHG"] },
+    { "id": "allego", "brand": "Allego", "operator_ids": ["DE*ALL", "DE*LPI"], "names": ["Allego"] },
+    { "id": "aral-pulse", "brand": "Aral pulse", "operator_ids": ["DE*BPE", "DE*BPT"], "names": ["Aral pulse", "BP Europa SE"] },
+    { "id": "electra", "brand": "Electra", "operator_ids": ["DE*ELD"], "names": ["Electra"] },
+    { "id": "enbw", "brand": "EnBW", "operator_ids": ["DE*EBW"], "names": ["ENBW"] },
+    { "id": "eon-drive", "brand": "E.ON Drive", "operator_ids": ["DE*EDR", "DE*UFC"], "names": ["E.ON Drive", "E.ON Drive Germany GmbH", "E.ON Drive Infrastructure GmbH"] },
+    { "id": "ewe-go", "brand": "EWE Go", "operator_ids": ["DE*2GO", "DE*EWE", "DE*WAY"], "names": ["DE*EWE"] },
+    { "id": "fastned", "brand": "Fastned", "operator_ids": ["DE*FAS"], "names": ["Fastned"] },
+    { "id": "ionity", "brand": "IONITY", "operator_ids": ["DE*ION", "DE*IOY"], "names": ["IONITY"] },
+    { "id": "jolt", "brand": "JOLT", "operator_ids": ["DE*JEG"], "names": ["JOLT Energy"] },
+    { "id": "kaufland", "brand": "Kaufland", "operator_ids": ["DE*KDL"], "names": ["Kaufland"] },
+    { "id": "lidl", "brand": "Lidl", "operator_ids": ["DE*LDL"], "names": ["Lidl"] },
+    { "id": "maingau", "brand": "MAINGAU Energie", "operator_ids": ["DE*MEG"], "names": ["MAINGAU Energie GmbH"] },
+    { "id": "mainova", "brand": "Mainova", "operator_ids": ["DE*MNV"], "names": ["Mainova AG"] },
+    { "id": "mer", "brand": "Mer", "operator_ids": ["DE*MER"], "names": ["Mer Germany"] },
+    { "id": "milence", "brand": "Milence", "operator_ids": ["DE*MIL"], "names": ["Milence", "Milence Germany GmbH"] },
+    { "id": "orlen", "brand": "ORLEN", "operator_ids": ["DE*ODE"], "names": ["ORLEN Deutschland"] },
+    { "id": "pfalzwerke", "brand": "Pfalzwerke", "operator_ids": ["DE*PDN", "DE*PWA"], "names": ["Pfalzwerke AG"] },
+    { "id": "plenitude", "brand": "Plenitude On The Road", "operator_ids": ["DE*PLN"], "names": ["Plenitude On The Road", "Plenitude On The Road  S.r.l."] },
+    { "id": "shell-recharge", "brand": "Shell Recharge", "operator_ids": ["DE*TNM"], "names": ["Shell Recharge"] },
+    { "id": "teag", "brand": "TEAG", "operator_ids": ["DE*TEA", "DE*TMO"], "names": ["TEAG Mobil"] },
+    { "id": "tesla", "brand": "Tesla", "operator_ids": ["DE*TSL"], "names": ["Tesla, Inc."] },
+    { "id": "totalenergies", "brand": "TotalEnergies", "operator_ids": ["DE*DES", "DE*TCB"], "names": ["TotalEnergies"] },
+    { "id": "vattenfall", "brand": "Vattenfall InCharge", "operator_ids": ["DE*VAT"], "names": ["Vattenfall InCharge", "Vattenfall Smarter Living GmbH"] },
+    { "id": "wirelane", "brand": "Wirelane", "operator_ids": ["DE*WLN"], "names": ["Wirelane GmbH", "Wirelane Public 1 GmbH", "Wirelane Retail GmbH"] }
+  ]
+}
